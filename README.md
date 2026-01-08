@@ -318,8 +318,3 @@ npm start
 ## Git Repository
 
 The project maintains a clean commit history with meaningful commit messages. Ensure all environment variables are set up before running the application.
-
-## Support
-
-For questions or issues, please contact: hr@technext.it
-
